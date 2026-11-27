@@ -15,7 +15,7 @@ I am passionate about learning new technologies, improving my technical skills, 
 
 **Bachelor of Science in Information Technology**  
 [New Era University](https://neu.edu.ph/)  
-2021 – Present
+2025 – Present
 
 ---
 
